@@ -247,7 +247,7 @@ nav .nav-bar .icon svg {
   font-size: 12px;
   line-height: 100%;
   color: rgba(255, 255, 255, 1);
-  margin-right: 167px;
+  margin-right: 162px;
 }
 .cards .card-Mountains .read-story svg,
 .cards .card-Sunset-Cityscapes .read-story svg,
@@ -269,7 +269,7 @@ nav .nav-bar .icon svg {
   
 }
 .cards .card-line {
-  width: 372px;
+  width: 360px;
   height: 6px;
   background: linear-gradient(
     rgba(255, 197, 147, 1),
@@ -279,16 +279,20 @@ nav .nav-bar .icon svg {
   transform: translate(-40px, 22px);
   opacity: 0;
 }
+
 .card-line-s{
-  width: 372px;
+  width: 360px;
   height: 6px;
   background: linear-gradient(
     rgba(255, 197, 147, 1),
     rgba(188, 113, 152, 1),
     rgba(90, 119, 255, 1)
   );
-  transform: translate(-40px, 18px);
+  transform: translate(-40px, 20px);
   opacity: 0;
+}
+.time{
+  padding-bottom: 4px !important;
 }
 .cards .card:hover .card-line ,.cards .card:hover .card-line-s{
   opacity: 1;
@@ -384,6 +388,12 @@ nav .nav-bar .icon svg {
   .cards .card-Architecturals .read-story a,.all-a {
     margin-right: 165px;
   }
+  .card-line-s{
+    width: 384px;
+  }
+  .cards .card-line {
+      width: 384px;
+  }
 }
 /* mobile */
 @media (max-width: 767px) {
@@ -399,6 +409,7 @@ nav .nav-bar .icon svg {
   .cards .card-Architecturals .read-story a,.all-a {
     margin-right: 185px;
   }
+  
 }
 
 /* footer */

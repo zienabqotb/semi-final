@@ -448,7 +448,7 @@ nav .nav-bar .icon svg {
   padding: 370px 40px 0px 40px;
 }
 .cards .card-line {
-  width: 374px;
+  width: 360px;
   height: 6px;
   background: linear-gradient(
     rgba(255, 197, 147, 1),
@@ -482,6 +482,9 @@ nav .nav-bar .icon svg {
 .cards .card-Architecturals .read-story a {
   margin-right: 180px;
 }
+.cards .card-line{
+  width: 384px;
+}
 }
 /* mobile */
 @media (max-width: 767px){
@@ -491,6 +494,9 @@ nav .nav-bar .icon svg {
   .cards .card-Architecturals{
     width: 100%;
   }
+  .cards .card-line{
+  width: 425px;
+}
 .cards .card-Mountains .line,
 .cards .card-Sunset-Cityscapes .line,
 .cards .card-18Days-Voyage .line,
